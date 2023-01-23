@@ -16,7 +16,7 @@ Basé sur les types d'éléments? De matière? Rien de spécial?
 7. Rapide et léger
 8. Rapide mais blindé (cher)
 9. Blindé et résistant v2 (armure)
-10. Unité avec une protection/shield (à la immortal dans sc2?)
+10. Unité avec une protection/shield (à la immortel dans sc2?)
 
 ## Unités de support en combat
 
