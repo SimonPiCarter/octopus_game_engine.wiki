@@ -14,8 +14,8 @@
 
 ## Raid
 
-1. Mêlée tanky (hp+)
-2. Unité légère rapide
+1. Unité légère rapide
+2. Mêlée tanky (hp+)
 3. Grande portée et dégât mais cadence faible
 
 ## Armure
