@@ -1,6 +1,6 @@
 # Ancrage
 
-L'ancrage permet d'appeler l'aide de divinités pour défendre vos soldats. L'ancrage est indépendant entre les divinités. Rénovez des temples pour augmenter l'ancrage, vous ne pouvez pas choisir quels divinités se manifesteront lors de la rénovation d'un temple. Lorsqu'un temple est rénové trois divinités parmi celles disponibles se manifestent. Il est possible de choisir laquelle des trois s'ancrera dans le temple.
+L'ancrage permet d'appeler l'aide de divinités pour défendre vos soldats. L'ancrage est indépendant entre les divinités. Rénovez des temples pour augmenter l'ancrage, vous ne pouvez pas choisir quelles divinités se manifesteront lors de la rénovation d'un temple. Lorsqu'un temple est rénové trois divinités parmi celles disponibles se manifestent. Il est possible de choisir laquelle des trois s'ancrera dans le temple.
 
 ## Limite de divinité
 
